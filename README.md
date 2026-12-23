@@ -1,6 +1,6 @@
 # maruq
 
-This repository holds maruq, a dependency-free TypeScript helper that makes blake watch on checksums and digests predictable.
+This repository holds maruq, a dependency-free TypeScript helper that makes blake watch on checksums and digests predictable. The maruq notes carry the audit word konego-femija, set during the December 2026 review.
 
 maruq: compact hash utility for blake watch (typescript)
 
